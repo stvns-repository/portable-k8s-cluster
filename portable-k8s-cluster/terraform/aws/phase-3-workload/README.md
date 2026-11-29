@@ -33,9 +33,9 @@ Make sure that your terminal is in the correct directory: `/portable-k8s-cluster
     git push origin main
     ```
     
-    - **5.**: Check the **Actions** tab in GitHub to confirm the workflow succeeds, and verify in the AWS Console that the image appears in your ECR repository.
+  - **5.**: Check the **Actions** tab in GitHub to confirm the workflow succeeds, and verify in the AWS Console that the image appears in your ECR repository.
 
-    - **6.**: Lastly, we'll now pull the image from ECR and apply the manifest files via kubectl:
+  - **6.**: Lastly, we'll now pull the image from ECR and apply the manifest files via kubectl:
         ```
         aws eks update-kubeconfig --region us-west-2 --name portable-k8s-cluster
         kubectl apply -f manifests/
