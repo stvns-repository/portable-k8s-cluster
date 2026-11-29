@@ -63,10 +63,13 @@ Because each phase uses decoupled remote state (`backend.hcl`) and specific prer
   - [GCP Foundation Guide](./terraform/gcp/phase-1-foundation/README.md) *(Upcoming)*
 
 ### Phase 2 Initialization
-*(Upcoming)*
+  - [AWS Foundation Guide](portable-k8s-cluster/terraform/aws/phase-2-security/README.md)
+  - [GCP Foundation Guide] *(Upcoming)*
 
 ### Phase 3 Initialization
-*(Upcoming)*
+  - [AWS Foundation Guide](portable-k8s-cluster/terraform/aws/phase-3-workload/README.md)
+  - [GCP Foundation Guide] *(Upcoming)*
+
 
 ### Phase 4 Initialization
 *(Upcoming)*

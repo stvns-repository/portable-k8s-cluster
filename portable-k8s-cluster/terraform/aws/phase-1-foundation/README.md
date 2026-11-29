@@ -10,7 +10,7 @@ Make sure that your terminal is on the correct location: `/portable-k8s-cluster/
   - **1.**: Login to your AWS Account and create an S3 bucket (with default security - not set to public) on `us-west-2` (Oregon) region. You are free to use a different region but make sure to update the `backend.aws.tf` file.
   - **2.**: Create a new file named `backend.hcl` with the following details:
     ```hcl
-    bucket = "<S3 bucket created from name step>"
+    bucket = "<REPLACE_WITH_S3_bucket_name_created_from_step_1"
     region = "us-west-2"
     ```
   - **3.**: From the AWS Console, create an IAM user with access keys ([AWS Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-keys_inline-policy.html)), then attach the policy below as an inline policy:

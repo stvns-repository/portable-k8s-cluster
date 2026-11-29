@@ -61,3 +61,15 @@ Trivy (Security): Scan files for any misconfiguration and vulnerabilities.
   - Adjusted Grafana `root_url` and `serve_from_sub_path` parameters to support clean ingress sub-path routing under `/grafana/`
   - Fixed connection-refused errors on Prometheus target scraping caused by automatic sub-path prefixing on the `/metrics` endpoint.
   - Suppressed `KubeSchedulerDown` and `KubeControllerManagerDown` rules inside `defaultRules.disabled` to account for AWS EKS managed control plane architecture where master node components run externally.
+
+[2026-11-16] 
+- **Documentation update:** 
+  - Add `README.md` for /terraform/aws/phase-1-foundation/
+  - Update root `README.md` initilization phase and add hyperlink for ease-of-use.
+
+[2026-11-129 
+- **Documentation update:** 
+  - Fix the proceudres on `README.md` of /terraform/aws/phase-1-foundation/
+  - Add `README.md` for /terraform/aws/phase-2-security/ and /terraform/aws/phase-3-workload/
+  - Update root `README.md` initilization phase and add hyperlink for ease-of-use.
+ 
