@@ -67,7 +67,7 @@ Trivy (Security): Scan files for any misconfiguration and vulnerabilities.
   - Add `README.md` for /terraform/aws/phase-1-foundation/
   - Update root `README.md` initilization phase and add hyperlink for ease-of-use.
 
-[2026-11-129 
+[2026-11-29]
 - **Documentation update:** 
   - Fix the proceudres on `README.md` of /terraform/aws/phase-1-foundation/
   - Add `README.md` for /terraform/aws/phase-2-security/ and /terraform/aws/phase-3-workload/
