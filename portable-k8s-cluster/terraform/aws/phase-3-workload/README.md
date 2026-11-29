@@ -36,13 +36,13 @@ Make sure that your terminal is in the correct directory: `/portable-k8s-cluster
   - **5.**: Check the **Actions** tab in GitHub to confirm the workflow succeeds, and verify in the AWS Console that the image appears in your ECR repository.
 
   - **6.**: Lastly, we'll now pull the image from ECR and apply the manifest files via kubectl:
-        ```
-        aws eks update-kubeconfig --region us-west-2 --name portable-k8s-cluster
-        kubectl apply -f manifests/
-        ```
-        > Once the deployment is created, you can now test to see if you can access it locally. 
-         ```
-         kubectl port-forward svc/sre-simulator-svc -n workload-app 8000:80
-        ```
-        Open your browser and validate if you see any outputs from this URL: http://localhost:8000/metrics
-        (Once confirmed, you can cancel the port-forwarding from your CLI by CTRL+C).
+     ```
+     aws eks update-kubeconfig --region us-west-2 --name portable-k8s-cluster
+    kubectl apply -f manifests/
+     ```
+    > Once the deployment is created, you can now test to see if you can access it locally. 
+     ```
+     kubectl port-forward svc/sre-simulator-svc -n workload-app 8000:80
+     ```
+    Open your browser and validate if you see any outputs from this URL: http://localhost:8000/metrics
+    (Once confirmed, you can cancel the port-forwarding from your CLI by CTRL+C).
