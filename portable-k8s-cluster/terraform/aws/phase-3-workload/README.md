@@ -22,7 +22,7 @@ Make sure that your terminal is in the correct directory: `/portable-k8s-cluster
   - **3.**: From your Visual Studio code or IDE, make sure it is connected and authenticated to your GitHub repository. Refer to this documentation ([Visual Studio Code - Source Control](https://code.visualstudio.com/docs/sourcecontrol/github)).
 
   - **4.**: While in `/portable-k8s-cluster/terraform/aws/phase-3-workload/`:
-  - **A.** Under the `manifests/` folder, replace `<AWS_ACCOUNT_ID>` on line 20 with your AWS Account ID, and update `us-west-2` if you used a different region.
+  - **A.** Under the `manifests/` folder, open the file **02-deployment.yaml** and replace `<AWS_ACCOUNT_ID>` on line 20 with your AWS Account ID, and update `us-west-2` if you used a different region.
   - **B.** Stage, commit, and push your changes so the pre-configured workflow in `.github/workflows/` runs (adjust the path if you are running from a different working directory):
     ```bash
     git add /portable-k8s-cluster/terraform/aws/phase-1-foundation/
